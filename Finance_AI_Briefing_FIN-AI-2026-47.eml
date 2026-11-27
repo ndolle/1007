@@ -1,0 +1,465 @@
+Subject: Finance & AI Briefing | FIN-AI-2026-47 | 23 November 2026
+X-Unsent: 1
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============0382636872342505108=="
+
+--===============0382636872342505108==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Finance & AI Briefing
+FIN-AI-2026-47 =C2=B7 23 November 2026 =C2=B7 Covering 16=E2=80=9322 November=
+ 2026
+
+---
+
+1. WHAT CHANGED
+
+
+The FCA has made financial-services AI adoption more comparable through a pub=
+lic repository of practical implementations.
+
+Launched on 19 November, the AI Spotlight Observatory draws on use cases from=
+ more than 200 organisations across 150 areas of activity. Developed with CFT=
+E and NayaOne, it introduces a common taxonomy, distinguishes use cases from =
+implementations and helps users identify emerging patterns. Coverage includes=
+ financial crime, compliance and agentic payments.
+
+
+
+The structural significance is not another catalogue of AI products. Comparab=
+le implementation evidence challenges the assumption that innovation spending=
+ can be justified through demonstrations, vendor benchmarks or peer announcem=
+ents alone.
+
+For banking management, that creates a stronger basis for questioning deploym=
+ent maturity, control coverage and claimed value. A showcased application is =
+not regulatory approval, proof of financial return or assurance that another =
+institution can deploy it safely. Responsibility for customer outcomes, procu=
+rement decisions and operational controls remains with the adopting bank.
+
+=E2=86=92 If you do one thing this week: Count how many funded AI initiatives=
+ have implementation evidence beyond a demonstration or vendor benchmark.
+
+
+Financial Conduct Authority (https://www.fca.org.uk/news/press-releases/fca-l=
+aunches-world-first-platform-giving-firms-new-insight-ai-innovation)
+
+2. MODEL RACE
+*Evaluating foundation model releases through enterprise cost, security, and =
+data sovereignty.*
+
+OPENAI: GPT-6.2 Astra and Sol
+OpenAI announces GPT-6.2 alongside Microsoft Foundry availability (https://ww=
+w.theregister.com/ai-and-ml/2026/11/17/satya-sorry-for-saas-y-snafu-look-over=
+-there-more-ai/5310594)
+
+
+Announced on 17 November, GPT-6.2 Astra and Sol extend OpenAI=E2=80=99s model=
+ portfolio, with Microsoft announcing Foundry availability. Access was report=
+ed through APIs and paid ChatGPT plans. The cited coverage does not establish=
+ downloadable weights, comparable token tariffs, deployment-specific residenc=
+y guarantees or measured hallucination reductions for banking workloads. Read=
+ more (https://www.theregister.com/ai-and-ml/2026/11/17/satya-sorry-for-saas-=
+y-snafu-look-over-there-more-ai/5310594)
+
+
+ALIBABA: Qwen4-Max
+Alibaba launches Qwen4-Max following experimental availability (https://qna.o=
+rg.qa/en/News-Area/News/2026-11/16/alibaba-launches-new-ai-model-qwen4-max)
+
+
+Launched on 16 November following experimental availability, Qwen4-Max is clo=
+sed-source, with weights unavailable for independent download. Alibaba claims=
+ improvements in coding and cybersecurity performance. Available reporting do=
+es not establish enterprise token prices, contractual data-residency options =
+or independently measured hallucination reductions; developer benchmarks are =
+not banking-specific validation. Read more (https://www.newsbytesapp.com/news=
+/science/alibaba-s-qwen4-max-claims-superior-performance-in-coding-and-cybers=
+ecurity-tasks/story)
+
+
+MICROSOFT: MAI Code 2
+Microsoft expands its own model portfolio (https://www.geekwire.com/2026/micr=
+osoft-jabs-at-openai-and-anthropic-touting-cheaper-customizable-ai-models-of-=
+its-own/)
+
+
+Released through GitHub Copilot on 17 November, MAI Code 2 is proprietary. Mi=
+crosoft claims 96% of a competing model=E2=80=99s coding performance at 5% of=
+ its price on selected benchmarks=E2=80=94not a universal token-cost comparis=
+on. Its licensed-weights programme supports customer Azure environments; no h=
+allucination-reduction measurement was reported. Read more (https://www.geekw=
+ire.com/2026/microsoft-jabs-at-openai-and-anthropic-touting-cheaper-customiza=
+ble-ai-models-of-its-own/)
+
+3. GROUP FOCUS
+*Published deployments, executive disclosures and strategic perspectives acro=
+ss BNP Paribas Group and entities.*
+
+
+- Cardif Brazil agent development =E2=80=94 In an executive interview publish=
+ed on 19 November, BNP Paribas Cardif described plans to incorporate AI agent=
+s into its next growth cycle in Brazil, developing models within the group. C=
+EO Emmanuel Pel=C3=A8ge identified financial returns, data security and impro=
+vements to partner and customer experience as priorities. Read more (https://=
+oglobo.globo.com/blogs/capital/post/2026/11/sem-recorrer-as-big-techs-segurad=
+ora-francesa-prepara-agentes-de-ia-para-crescer-no-brasil.ghtml)
+- Asset Management distribution technology =E2=80=94 Coverage published on 22=
+ November described BNP Paribas Asset Management pursuing AI, money-market-fu=
+nd tokenisation and fintech partnerships to prepare future distribution chann=
+els, drawing on group resources. The account presents a technology agenda rat=
+her than a quantified AI investment commitment or evidence that every initiat=
+ive has entered production. Read more (https://www.h24finance.com/news/acteur=
+s/17332/bnp-paribas-am-accelere-dans-l%E2%80%99ia-la-tokenisation-de-fonds-mo=
+netaires-et-les-fintechs-pour-preparer-la-distribution-de-demain)
+- Canada workforce perspective =E2=80=94 An official commentary published on =
+17 November advocated investment in training, upskilling and reskilling along=
+side AI technology. It positioned automation as creating capacity for judgmen=
+t, analysis, communication and problem-solving. This is a published strategic=
+ perspective, not an announcement of a funded employee programme or measured =
+productivity outcome. Read more (https://www.bnpparibas.ca/en/canadas-next-ch=
+apter-turning-ambition-into-action/)
+
+
+4. CONTROL CONSIDERATIONS
+
+
+- Whether investment papers distinguish proposed use cases, tested implementa=
+tions and production deployments, with evidence of control effectiveness and =
+financial outcomes assessed separately from vendor demonstrations or inclusio=
+n in industry showcases? (Strategy, Finance)
+- Whether coding-model cost comparisons use representative bank workloads, eq=
+uivalent quality thresholds and complete operating costs, rather than extrapo=
+lating savings from benchmarks selected by the developer or temporary commerc=
+ial terms? (Engineering, Procurement)
+- Whether downloadable model weights have documented provenance, licence perm=
+issions, security assessments and maintenance ownership, with deployment revi=
+ews covering memory requirements, monitoring connections and the handling of =
+sensitive banking information? (Architecture, Security)
+- Whether accounting agents operate within transaction limits and approval bo=
+undaries, preserve supporting evidence and allow finance teams to reconstruct=
+ journal preparation, exception handling and any subsequent human interventio=
+n? (Financial Control, Internal Audit)
+- Whether fraud-detection testing using synthetic data is supplemented by eva=
+luation against operational patterns, customer impacts and adversarial behavi=
+our, with limitations documented before results support production deployment=
+ decisions? (Financial Crime, Model Risk)
+- Whether customer-payment workflows reserve probabilistic models for tasks r=
+equiring interpretation, while deterministic steps retain predictable executi=
+on, clear exception handling and measurable comparisons of quality, processin=
+g time and cost? (Payments Operations, Technology)
+- Whether supervisory-readiness records connect each AI application to its da=
+ta sources, customer-data protections, operational dependencies and accountab=
+le owner, with evidence that controls function beyond written policies or des=
+ign documents? (Compliance, Operational Risk)
+- Whether employee-development plans identify the judgment and escalation ski=
+lls needed alongside automation, and distinguish training participation, prac=
+tical competence and realised capacity gains when management assesses workfor=
+ce transformation? (Human Resources, Business Management)
+
+
+5. ALSO THIS WEEK
+
+
+- [Infrastructure] =E2=80=94 DataRobot and Dell announced a Middle East colla=
+boration for sovereign agentic AI, initially targeting financial services and=
+ logistics. Read more (https://www.intelligentdatacentres.com/2026/11/16/data=
+robot-and-dell-technologies-collaborate-to-deliver-sovereign-agentic-ai-to-mi=
+ddle-east-enterprises/)
+- [Macro & Capital] =E2=80=94 Arva AI raised $20 million in Series A financin=
+g led by Arthur Ventures to expand banking-operations automation. Read more (=
+https://www.citybiz.co/article/935206/arva-ai-raises-20-million-series-a-led-=
+by-arthur-ventures-to-expand-ai-automation-for-banks-and-fintechs/)
+- [Macro & Capital] =E2=80=94 Bajaj Finserv Intelligence and Pennant Technolo=
+gies backed Soket AI with $4 million for AI development. Read more (https://w=
+ww.business-standard.com/industry/news/bajaj-finserv-pennant-invest-4-million=
+-soket-ai-indigenous-llm-126111800589_1.html)
+- [Macro & Capital] =E2=80=94 Pretxt launched an AI-agent runtime-oversight p=
+latform with $5 million in funding. Read more (https://siliconangle.com/2026/=
+11/17/with-5m-in-funding-pretxt-launches-runtime-oversight-layer-to-supervise=
+-ai-agents-in-real-time/)
+- [Cyber & Risk] =E2=80=94 Cowbell introduced AI liability insurance for US s=
+mall and medium-sized enterprises. Read more (https://www.cybersecurity-insid=
+ers.com/cowbell-introduces-standalone-ai-liability-insurance-to-address-agent=
+ic-ai-risks-for-u-s-smes/)
+- [Cyber & Risk] =E2=80=94 ICBA met the White House Super Intelligence Task F=
+orce to discuss cyber threats and highlighted its OpenAI alliance. Read more =
+(https://www.icba.org/w/icba-meets-with-white-house-ai-task-force)
+- [Talent & Workforce] =E2=80=94 ADIB partnered with Microsoft on a Copilot p=
+romptathon for employee AI capability development. Read more (https://ffnews.=
+com/news/adib-hosts-microsoft-copilot-promptathon-to-accelerate-ai-capability=
+-building-ac-47456ccd)
+- [Talent & Workforce] =E2=80=94 Lloyds=E2=80=99 reported plans include more =
+than 1,000 AI-related roles during 2026, with almost 300 connected to agentic=
+ AI. Read more (https://qa-financial.com/lloyds-names-new-security-chief-as-a=
+i-raises-assurance-stakes/)
+- [Talent & Workforce] =E2=80=94 Barclays appointed Anita Tanna as its first =
+chief AI officer to accelerate adoption across the bank. Read more (https://t=
+hefinancialtechnologyreport.com/barclays-names-first-chief-ai-officer-as-auto=
+mation-reshapes-staffing/)
+- [Talent & Workforce] =E2=80=94 EC-Council launched an AI audit certificatio=
+n with practical assessment components. Read more (https://www.prnewswire.com=
+/in/news-releases/ec-council-launches-industrys-first-hands-on-ai-audit-certi=
+fication-as-india-seeks-role-in-shaping-global-ai-rules-302946444.html)
+- [Infrastructure] =E2=80=94 ControlUp launched usage insights covering Copil=
+ot, ChatGPT, Gemini and other AI tools. Read more (https://aithority.com/mach=
+ine-learning/controlup-launches-ai-visibility-usage-insights-to-give-it-a-uni=
+fied-view-of-copilot-chatgpt-gemini-and-other-ai-tools/)
+- [Cyber & Risk] =E2=80=94 A report found 44% of anti-fraud teams experienced=
+ an increase in deepfake fraud. Read more (https://www.wealthprofessional.ca/=
+news/industry-news/deepfake-fraud-climbs-for-44-of-anti-fraud-teams-report/39=
+4030)
+
+--===============0382636872342505108==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!doctype html><html lang=3D"en"><head><meta charset=3D"utf-8"><meta name=3D"=
+viewport" content=3D"width=3Ddevice-width, initial-scale=3D1"></head><body st=
+yle=3D"margin:0;padding:0;background:#f1f4f3;font-family:Arial,Helvetica,sans=
+-serif;color:#24332e;"><table role=3D"presentation" width=3D"100%" cellspacin=
+g=3D"0" cellpadding=3D"0" style=3D"background:#f1f4f3;"><tr><td align=3D"cent=
+er" style=3D"padding:20px 8px;"><!--[if mso]><table role=3D"presentation" wid=
+th=3D"800"><tr><td><![endif]--><table role=3D"presentation" width=3D"100%" ce=
+llspacing=3D"0" cellpadding=3D"0" style=3D"max-width:800px;background:#ffffff=
+;"><tr><td style=3D"background:#006b4e;padding:28px 30px;color:#ffffff;"><h1 =
+style=3D"font-size:29px;margin:0 0 10px;">Finance &amp; AI Briefing</h1><p st=
+yle=3D"font-size:15px;line-height:1.5;margin:0;">FIN-AI-2026-47 &nbsp;=C2=B7&=
+nbsp; 23 November 2026<br>Covering 16=E2=80=9322 November 2026</p></td></tr><=
+tr><td style=3D"padding:12px 30px 30px;font-size:16px;line-height:1.6;"><h3 s=
+tyle=3D"font-size:19px;color:#007d59;border-bottom:2px solid #008760;padding:=
+10px 0 8px;margin:28px 0 14px;">1. WHAT CHANGED</h3>
+<p style=3D"margin:0 0 15px;"><strong style=3D"font-weight:700;">The FCA has =
+made financial-services AI adoption more comparable through a public reposito=
+ry of practical implementations.</strong></p>
+<p style=3D"margin:0 0 15px;">Launched on 19 November, the AI Spotlight Obser=
+vatory draws on use cases from more than 200 organisations across 150 areas o=
+f activity. Developed with CFTE and NayaOne, it introduces a common taxonomy,=
+ distinguishes use cases from implementations and helps users identify emergi=
+ng patterns. Coverage includes financial crime, compliance and agentic paymen=
+ts.</p>
+<p style=3D"margin:0 0 15px;">The structural significance is not another cata=
+logue of AI products. Comparable implementation evidence challenges the assum=
+ption that innovation spending can be justified through demonstrations, vendo=
+r benchmarks or peer announcements alone.</p>
+<p style=3D"margin:0 0 15px;">For banking management, that creates a stronger=
+ basis for questioning deployment maturity, control coverage and claimed valu=
+e. A showcased application is not regulatory approval, proof of financial ret=
+urn or assurance that another institution can deploy it safely. Responsibilit=
+y for customer outcomes, procurement decisions and operational controls remai=
+ns with the adopting bank.</p>
+<p style=3D"margin:16px 0;padding:14px;background:#e8f4ef;border-left:4px sol=
+id #008760;">=E2=86=92 <strong>If you do one thing this week:</strong> Count =
+how many funded AI initiatives have implementation evidence beyond a demonstr=
+ation or vendor benchmark.</p>
+<p style=3D"margin:0 0 15px;"><a style=3D"color:#007d59;text-decoration:under=
+line;" href=3D"https://www.fca.org.uk/news/press-releases/fca-launches-world-=
+first-platform-giving-firms-new-insight-ai-innovation">Financial Conduct Auth=
+ority</a></p>
+<h3 style=3D"font-size:19px;color:#007d59;border-bottom:2px solid #008760;pad=
+ding:10px 0 8px;margin:28px 0 14px;">2. MODEL RACE</h3>
+<p style=3D"margin:0 0 15px;"><em style=3D"color:#53625e;">Evaluating foundat=
+ion model releases through enterprise cost, security, and data sovereignty.</=
+em></p>
+<h4 style=3D"font-size:17px;color:#173a32;margin:22px 0 5px;"><strong style=
+=3D"font-weight:700;">OPENAI: GPT-6.2 Astra and Sol</strong></h4>
+<p style=3D"margin:0 0 15px;"><a style=3D"color:#007d59;text-decoration:under=
+line;" href=3D"https://www.theregister.com/ai-and-ml/2026/11/17/satya-sorry-f=
+or-saas-y-snafu-look-over-there-more-ai/5310594">OpenAI announces GPT-6.2 alo=
+ngside Microsoft Foundry availability</a></p>
+<p style=3D"margin:0 0 15px;">Announced on 17 November, GPT-6.2 Astra and Sol=
+ extend OpenAI=E2=80=99s model portfolio, with Microsoft announcing Foundry a=
+vailability. Access was reported through APIs and paid ChatGPT plans. The cit=
+ed coverage does not establish downloadable weights, comparable token tariffs=
+, deployment-specific residency guarantees or measured hallucination reductio=
+ns for banking workloads. <a style=3D"color:#007d59;text-decoration:underline=
+;" href=3D"https://www.theregister.com/ai-and-ml/2026/11/17/satya-sorry-for-s=
+aas-y-snafu-look-over-there-more-ai/5310594">Read more</a></p>
+<h4 style=3D"font-size:17px;color:#173a32;margin:22px 0 5px;"><strong style=
+=3D"font-weight:700;">ALIBABA: Qwen4-Max</strong></h4>
+<p style=3D"margin:0 0 15px;"><a style=3D"color:#007d59;text-decoration:under=
+line;" href=3D"https://qna.org.qa/en/News-Area/News/2026-11/16/alibaba-launch=
+es-new-ai-model-qwen4-max">Alibaba launches Qwen4-Max following experimental =
+availability</a></p>
+<p style=3D"margin:0 0 15px;">Launched on 16 November following experimental =
+availability, Qwen4-Max is closed-source, with weights unavailable for indepe=
+ndent download. Alibaba claims improvements in coding and cybersecurity perfo=
+rmance. Available reporting does not establish enterprise token prices, contr=
+actual data-residency options or independently measured hallucination reducti=
+ons; developer benchmarks are not banking-specific validation. <a style=3D"co=
+lor:#007d59;text-decoration:underline;" href=3D"https://www.newsbytesapp.com/=
+news/science/alibaba-s-qwen4-max-claims-superior-performance-in-coding-and-cy=
+bersecurity-tasks/story">Read more</a></p>
+<h4 style=3D"font-size:17px;color:#173a32;margin:22px 0 5px;"><strong style=
+=3D"font-weight:700;">MICROSOFT: MAI Code 2</strong></h4>
+<p style=3D"margin:0 0 15px;"><a style=3D"color:#007d59;text-decoration:under=
+line;" href=3D"https://www.geekwire.com/2026/microsoft-jabs-at-openai-and-ant=
+hropic-touting-cheaper-customizable-ai-models-of-its-own/">Microsoft expands =
+its own model portfolio</a></p>
+<p style=3D"margin:0 0 15px;">Released through GitHub Copilot on 17 November,=
+ MAI Code 2 is proprietary. Microsoft claims 96% of a competing model=E2=80=
+=99s coding performance at 5% of its price on selected benchmarks=E2=80=94not=
+ a universal token-cost comparison. Its licensed-weights programme supports c=
+ustomer Azure environments; no hallucination-reduction measurement was report=
+ed. <a style=3D"color:#007d59;text-decoration:underline;" href=3D"https://www=
+.geekwire.com/2026/microsoft-jabs-at-openai-and-anthropic-touting-cheaper-cus=
+tomizable-ai-models-of-its-own/">Read more</a></p>
+<h3 style=3D"font-size:19px;color:#007d59;border-bottom:2px solid #008760;pad=
+ding:10px 0 8px;margin:28px 0 14px;">3. GROUP FOCUS</h3>
+<p style=3D"margin:0 0 15px;"><em style=3D"color:#53625e;">Published deployme=
+nts, executive disclosures and strategic perspectives across BNP Paribas Grou=
+p and entities.</em></p>
+<ul style=3D"padding-left:22px;margin:0 0 18px;">
+<li style=3D"margin-bottom:12px;"><strong style=3D"font-weight:700;">Cardif B=
+razil agent development</strong> =E2=80=94 In an executive interview publishe=
+d on 19 November, BNP Paribas Cardif described plans to incorporate AI agents=
+ into its next growth cycle in Brazil, developing models within the group. CE=
+O Emmanuel Pel=C3=A8ge identified financial returns, data security and improv=
+ements to partner and customer experience as priorities. <a style=3D"color:#0=
+07d59;text-decoration:underline;" href=3D"https://oglobo.globo.com/blogs/capi=
+tal/post/2026/11/sem-recorrer-as-big-techs-seguradora-francesa-prepara-agente=
+s-de-ia-para-crescer-no-brasil.ghtml">Read more</a></li>
+<li style=3D"margin-bottom:12px;"><strong style=3D"font-weight:700;">Asset Ma=
+nagement distribution technology</strong> =E2=80=94 Coverage published on 22 =
+November described BNP Paribas Asset Management pursuing AI, money-market-fun=
+d tokenisation and fintech partnerships to prepare future distribution channe=
+ls, drawing on group resources. The account presents a technology agenda rath=
+er than a quantified AI investment commitment or evidence that every initiati=
+ve has entered production. <a style=3D"color:#007d59;text-decoration:underlin=
+e;" href=3D"https://www.h24finance.com/news/acteurs/17332/bnp-paribas-am-acce=
+lere-dans-l%E2%80%99ia-la-tokenisation-de-fonds-monetaires-et-les-fintechs-po=
+ur-preparer-la-distribution-de-demain">Read more</a></li>
+<li style=3D"margin-bottom:12px;"><strong style=3D"font-weight:700;">Canada w=
+orkforce perspective</strong> =E2=80=94 An official commentary published on 1=
+7 November advocated investment in training, upskilling and reskilling alongs=
+ide AI technology. It positioned automation as creating capacity for judgment=
+, analysis, communication and problem-solving. This is a published strategic =
+perspective, not an announcement of a funded employee programme or measured p=
+roductivity outcome. <a style=3D"color:#007d59;text-decoration:underline;" hr=
+ef=3D"https://www.bnpparibas.ca/en/canadas-next-chapter-turning-ambition-into=
+-action/">Read more</a></li>
+</ul>
+<h3 style=3D"font-size:19px;color:#007d59;border-bottom:2px solid #008760;pad=
+ding:10px 0 8px;margin:28px 0 14px;">4. CONTROL CONSIDERATIONS</h3>
+<ul style=3D"padding-left:22px;margin:0 0 18px;">
+<li style=3D"margin-bottom:12px;">Whether investment papers distinguish propo=
+sed use cases, tested implementations and production deployments, with eviden=
+ce of control effectiveness and financial outcomes assessed separately from v=
+endor demonstrations or inclusion in industry showcases? (Strategy, Finance)<=
+/li>
+<li style=3D"margin-bottom:12px;">Whether coding-model cost comparisons use r=
+epresentative bank workloads, equivalent quality thresholds and complete oper=
+ating costs, rather than extrapolating savings from benchmarks selected by th=
+e developer or temporary commercial terms? (Engineering, Procurement)</li>
+<li style=3D"margin-bottom:12px;">Whether downloadable model weights have doc=
+umented provenance, licence permissions, security assessments and maintenance=
+ ownership, with deployment reviews covering memory requirements, monitoring =
+connections and the handling of sensitive banking information? (Architecture,=
+ Security)</li>
+<li style=3D"margin-bottom:12px;">Whether accounting agents operate within tr=
+ansaction limits and approval boundaries, preserve supporting evidence and al=
+low finance teams to reconstruct journal preparation, exception handling and =
+any subsequent human intervention? (Financial Control, Internal Audit)</li>
+<li style=3D"margin-bottom:12px;">Whether fraud-detection testing using synth=
+etic data is supplemented by evaluation against operational patterns, custome=
+r impacts and adversarial behaviour, with limitations documented before resul=
+ts support production deployment decisions? (Financial Crime, Model Risk)</li>
+<li style=3D"margin-bottom:12px;">Whether customer-payment workflows reserve =
+probabilistic models for tasks requiring interpretation, while deterministic =
+steps retain predictable execution, clear exception handling and measurable c=
+omparisons of quality, processing time and cost? (Payments Operations, Techno=
+logy)</li>
+<li style=3D"margin-bottom:12px;">Whether supervisory-readiness records conne=
+ct each AI application to its data sources, customer-data protections, operat=
+ional dependencies and accountable owner, with evidence that controls functio=
+n beyond written policies or design documents? (Compliance, Operational Risk)=
+</li>
+<li style=3D"margin-bottom:12px;">Whether employee-development plans identify=
+ the judgment and escalation skills needed alongside automation, and distingu=
+ish training participation, practical competence and realised capacity gains =
+when management assesses workforce transformation? (Human Resources, Business=
+ Management)</li>
+</ul>
+<h3 style=3D"font-size:19px;color:#007d59;border-bottom:2px solid #008760;pad=
+ding:10px 0 8px;margin:28px 0 14px;">5. ALSO THIS WEEK</h3>
+<ul style=3D"padding-left:22px;margin:0 0 18px;">
+<li style=3D"margin-bottom:12px;"><strong style=3D"font-weight:700;">[Infrast=
+ructure]</strong> =E2=80=94 DataRobot and Dell announced a Middle East collab=
+oration for sovereign agentic AI, initially targeting financial services and =
+logistics. <a style=3D"color:#007d59;text-decoration:underline;" href=3D"http=
+s://www.intelligentdatacentres.com/2026/11/16/datarobot-and-dell-technologies=
+-collaborate-to-deliver-sovereign-agentic-ai-to-middle-east-enterprises/">Rea=
+d more</a></li>
+<li style=3D"margin-bottom:12px;"><strong style=3D"font-weight:700;">[Macro &=
+amp; Capital]</strong> =E2=80=94 Arva AI raised $20 million in Series A finan=
+cing led by Arthur Ventures to expand banking-operations automation. <a style=
+=3D"color:#007d59;text-decoration:underline;" href=3D"https://www.citybiz.co/=
+article/935206/arva-ai-raises-20-million-series-a-led-by-arthur-ventures-to-e=
+xpand-ai-automation-for-banks-and-fintechs/">Read more</a></li>
+<li style=3D"margin-bottom:12px;"><strong style=3D"font-weight:700;">[Macro &=
+amp; Capital]</strong> =E2=80=94 Bajaj Finserv Intelligence and Pennant Techn=
+ologies backed Soket AI with $4 million for AI development. <a style=3D"color=
+:#007d59;text-decoration:underline;" href=3D"https://www.business-standard.co=
+m/industry/news/bajaj-finserv-pennant-invest-4-million-soket-ai-indigenous-ll=
+m-126111800589_1.html">Read more</a></li>
+<li style=3D"margin-bottom:12px;"><strong style=3D"font-weight:700;">[Macro &=
+amp; Capital]</strong> =E2=80=94 Pretxt launched an AI-agent runtime-oversigh=
+t platform with $5 million in funding. <a style=3D"color:#007d59;text-decorat=
+ion:underline;" href=3D"https://siliconangle.com/2026/11/17/with-5m-in-fundin=
+g-pretxt-launches-runtime-oversight-layer-to-supervise-ai-agents-in-real-time=
+/">Read more</a></li>
+<li style=3D"margin-bottom:12px;"><strong style=3D"font-weight:700;">[Cyber &=
+amp; Risk]</strong> =E2=80=94 Cowbell introduced AI liability insurance for U=
+S small and medium-sized enterprises. <a style=3D"color:#007d59;text-decorati=
+on:underline;" href=3D"https://www.cybersecurity-insiders.com/cowbell-introdu=
+ces-standalone-ai-liability-insurance-to-address-agentic-ai-risks-for-u-s-sme=
+s/">Read more</a></li>
+<li style=3D"margin-bottom:12px;"><strong style=3D"font-weight:700;">[Cyber &=
+amp; Risk]</strong> =E2=80=94 ICBA met the White House Super Intelligence Tas=
+k Force to discuss cyber threats and highlighted its OpenAI alliance. <a styl=
+e=3D"color:#007d59;text-decoration:underline;" href=3D"https://www.icba.org/w=
+/icba-meets-with-white-house-ai-task-force">Read more</a></li>
+<li style=3D"margin-bottom:12px;"><strong style=3D"font-weight:700;">[Talent =
+&amp; Workforce]</strong> =E2=80=94 ADIB partnered with Microsoft on a Copilo=
+t promptathon for employee AI capability development. <a style=3D"color:#007d=
+59;text-decoration:underline;" href=3D"https://ffnews.com/news/adib-hosts-mic=
+rosoft-copilot-promptathon-to-accelerate-ai-capability-building-ac-47456ccd">=
+Read more</a></li>
+<li style=3D"margin-bottom:12px;"><strong style=3D"font-weight:700;">[Talent =
+&amp; Workforce]</strong> =E2=80=94 Lloyds=E2=80=99 reported plans include mo=
+re than 1,000 AI-related roles during 2026, with almost 300 connected to agen=
+tic AI. <a style=3D"color:#007d59;text-decoration:underline;" href=3D"https:/=
+/qa-financial.com/lloyds-names-new-security-chief-as-ai-raises-assurance-stak=
+es/">Read more</a></li>
+<li style=3D"margin-bottom:12px;"><strong style=3D"font-weight:700;">[Talent =
+&amp; Workforce]</strong> =E2=80=94 Barclays appointed Anita Tanna as its fir=
+st chief AI officer to accelerate adoption across the bank. <a style=3D"color=
+:#007d59;text-decoration:underline;" href=3D"https://thefinancialtechnologyre=
+port.com/barclays-names-first-chief-ai-officer-as-automation-reshapes-staffin=
+g/">Read more</a></li>
+<li style=3D"margin-bottom:12px;"><strong style=3D"font-weight:700;">[Talent =
+&amp; Workforce]</strong> =E2=80=94 EC-Council launched an AI audit certifica=
+tion with practical assessment components. <a style=3D"color:#007d59;text-dec=
+oration:underline;" href=3D"https://www.prnewswire.com/in/news-releases/ec-co=
+uncil-launches-industrys-first-hands-on-ai-audit-certification-as-india-seeks=
+-role-in-shaping-global-ai-rules-302946444.html">Read more</a></li>
+<li style=3D"margin-bottom:12px;"><strong style=3D"font-weight:700;">[Infrast=
+ructure]</strong> =E2=80=94 ControlUp launched usage insights covering Copilo=
+t, ChatGPT, Gemini and other AI tools. <a style=3D"color:#007d59;text-decorat=
+ion:underline;" href=3D"https://aithority.com/machine-learning/controlup-laun=
+ches-ai-visibility-usage-insights-to-give-it-a-unified-view-of-copilot-chatgp=
+t-gemini-and-other-ai-tools/">Read more</a></li>
+<li style=3D"margin-bottom:12px;"><strong style=3D"font-weight:700;">[Cyber &=
+amp; Risk]</strong> =E2=80=94 A report found 44% of anti-fraud teams experien=
+ced an increase in deepfake fraud. <a style=3D"color:#007d59;text-decoration:=
+underline;" href=3D"https://www.wealthprofessional.ca/news/industry-news/deep=
+fake-fraud-climbs-for-44-of-anti-fraud-teams-report/394030">Read more</a></li>
+</ul>
+</td></tr><tr><td style=3D"background:#e8f4ef;padding:16px 30px;font-size:13p=
+x;color:#426158;">FIN-AI-2026-47 &nbsp;|&nbsp; End of briefing</td></tr></tab=
+le><!--[if mso]></td></tr></table><![endif]--></td></tr></table></body></html>
+
+--===============0382636872342505108==--
