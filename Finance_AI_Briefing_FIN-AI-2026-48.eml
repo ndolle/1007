@@ -1,0 +1,564 @@
+Subject: Finance & AI Briefing | FIN-AI-2026-48 | 30 November 2026
+X-Unsent: 1
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============1892873702343991429=="
+
+--===============1892873702343991429==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+# Finance & AI Briefing
+**FIN-AI-2026-48** =C2=B7 30 November 2026 =C2=B7 Covering 23=E2=80=9329 Nove=
+mber 2026
+
+---
+
+### 1. WHAT CHANGED
+
+
+**Cashfree=E2=80=99s agent wallet moves AI-assisted bill payment from recomme=
+ndations into authorised execution.**
+
+Reporting on 24 November described a wallet allowing personal AI agents to pa=
+y bills within user-defined budgets. Cashfree said more than 100 agents and b=
+ot developers had integrated the wallet. Other payment categories remained un=
+der testing: the announcement does not establish unrestricted autonomous purc=
+hasing or bank-wide adoption.
+
+
+
+The structural change is the separation between the person authorising expend=
+iture and the software selecting or executing the payment. A budget constrain=
+s the amount an agent can spend, but does not by itself establish whether the=
+ beneficiary, timing or underlying obligation is legitimate.
+
+For banks and payment providers, this changes the evidence needed when a tran=
+saction is disputed. Authentication, delegated authority, merchant verificati=
+on and execution records become connected control questions. A technically au=
+thorised payment can still produce an unintended customer outcome, making con=
+sent design and liability allocation central to product economics.
+
+=E2=86=92 If you do one thing this week: Check whether agent-payment records =
+preserve the customer=E2=80=99s original instruction separately from the agen=
+t=E2=80=99s interpretation and executed transaction.
+
+
+[Analytics Insight](https://www.analyticsinsight.net/news/cashfree-wallet-can=
+-ai-agents-now-pay-your-bills)
+
+### 2. MODEL RACE
+*Evaluating foundation model releases through enterprise cost, security, and =
+data sovereignty.*
+
+#### **BAIDU: ERNIE 5.5 Flash weights**
+[Baidu releases commercially usable model weights](https://decrypt.co/384015/=
+china-google-released-fast-new-ai-model-free-baidu-ernie)
+
+
+Reporting on 25 November confirms downloadable ERNIE 5.5 Flash weights, creat=
+ing a commercially usable alternative to proprietary services. This is a weig=
+hts-availability milestone following earlier preview access. The reporting do=
+es not establish bank deployment costs, contractual residency guarantees or i=
+ndependently measured hallucination reductions in regulated financial workflo=
+ws. [Read more](https://decrypt.co/384015/china-google-released-fast-new-ai-m=
+odel-free-baidu-ernie)
+
+
+#### **GOOGLE GEMMA: Community quantisation reduces hardware footprint**
+[Gemma 4 31B checkpoint targets a 24GB GPU](https://alphasignal.ai/model/goog=
+le-deepmind-s-gemma-4-31b-now-fits-on-a-24gb-gpu)
+
+
+Reported on 28 November, a community-published four-bit quantisation reduces =
+Gemma 4 31B=E2=80=99s checkpoint to 20.9GB. This is not a new Google release.=
+ Runtime memory exceeds weight size, limiting 24GB GPU headroom. Local deploy=
+ment is the opportunity; production costs, licence suitability and hallucinat=
+ion performance remain unestablished here. [Read more](https://alphasignal.ai=
+/model/google-deepmind-s-gemma-4-31b-now-fits-on-a-24gb-gpu)
+
+
+#### **DEEPSEEK: Ascend 950 inference updates**
+[DeepSeek updates open-source accelerator libraries](https://pandaily.com/dee=
+pseek-ascend-950-flashmla-deepgemm-deepep-updates)
+
+
+Updates reported on 29 November improve inference libraries for Huawei Ascend=
+ 950 accelerators, rather than introducing a new foundation model. Project-re=
+ported throughput gains concern hardware execution. They do not establish low=
+er enterprise token prices, deployment jurisdiction, total operating savings =
+or reduced hallucinations in banking applications under production conditions=
+. [Read more](https://pandaily.com/deepseek-ascend-950-flashmla-deepgemm-deep=
+ep-updates)
+
+
+### 3. KEY DEVELOPMENTS
+*Verifiable industry milestones, major peer deployments, and regulatory frame=
+work shifts.*
+
+#### **BANK DANAMON: Collections and telesales partnership**
+[Danamon and Advance Intelligence sign AI memorandum](https://technode.global=
+/2026/11/24/bank-danamon-indonesia-advance-intelligence-ink-ai-partnership/)
+
+
+Bank Danamon and Advance Intelligence Group signed an MOU to explore agents f=
+or collections and telesales, according to reporting on 24 November. The prop=
+osed applications retain Danamon oversight, with customer-data processing sub=
+ject to Indonesian protection and localisation requirements. The agreement es=
+tablishes an exploration programme, not a completed production deployment. [R=
+ead more](https://technode.global/2026/11/24/bank-danamon-indonesia-advance-i=
+ntelligence-ink-ai-partnership/)
+
+
+#### **NH NONGHYUP BANK: Agent-development programme expands**
+[Bank targets 150 agents during 2027](https://en.sedaily.com/finance/2026/11/=
+26/nh-nonghyup-bank-shifts-to-continuous-ai-agent-development)
+
+
+NH NongHyup Bank plans to deploy 150 agents in 2027 and move from pilots to c=
+ontinuous development, with engineers working alongside frontline employees. =
+Its stated ambition extends AI across financial operations by 2030. These are=
+ delivery targets; the report does not establish that 150 agents are already =
+operating. [Read more](https://en.sedaily.com/finance/2026/11/26/nh-nonghyup-=
+bank-shifts-to-continuous-ai-agent-development)
+
+
+#### **AZERBAIJAN CENTRAL BANK: Model risk enters supervisory priorities**
+[Supervisor sets out its 2027 focus](https://www.trend.az/azerbaijan/4249958.=
+html)
+
+
+At the International Banking Forum on 24 November, Azerbaijan=E2=80=99s centr=
+al bank identified model risk as a key supervisory priority for 2027, alongsi=
+de credit and operational risk. The announcement places model oversight on th=
+e supervisory agenda; it does not itself establish detailed new capital requi=
+rements or completed findings against banks. [Read more](https://www.trend.az=
+/azerbaijan/4249958.html)
+
+
+#### **INDIA: Consultation prepares sector-specific AI governance**
+[Officials outline planned AI consultation paper](https://economictimes.india=
+times.com/tech/artificial-intelligence/ai-consultation-paper-to-set-ground-fo=
+r-sectoral-rules-officials/articleshow/136111515.cms)
+
+
+Officials said India=E2=80=99s technology ministry is preparing an AI consult=
+ation paper establishing common governance principles that sectoral regulator=
+s could adapt. Reporting on 24 November describes a proposed framework rather=
+ than enacted financial-services rules. The distinction separates policy dire=
+ction from requirements already binding on banks, insurers or other regulated=
+ institutions. [Read more](https://economictimes.indiatimes.com/tech/artifici=
+al-intelligence/ai-consultation-paper-to-set-ground-for-sectoral-rules-offici=
+als/articleshow/136111515.cms)
+
+
+### GROUP FOCUS
+*Published operational updates, client initiatives and corporate disclosures =
+across BNP Paribas Group and entities.*
+
+
+- **Axepta contract-termination processing** =E2=80=94 A Salesforce executive=
+=E2=80=99s account published on 27 November described Axepta BNP Paribas usin=
+g agents to perform contract-termination checks. Reported processing time fel=
+l from 20=E2=80=9330 minutes to three minutes, with an 80% workload reduction=
+. These are vendor-reported operational figures, not independently audited gr=
+oup-wide savings. [Read more](https://fdmagazine.be/columns/de-cfo-draagt-ste=
+eds-vaker-de-verantwoordelijkheid-voor-ai-in-het-bedrijf/)
+- **Provence M=C3=A9diterran=C3=A9e client engagement** =E2=80=94 Coverage pu=
+blished on 24 November described a BNP Paribas business-centre event in Marse=
+ille for approximately 30 SME and mid-sized-company leaders. Entrepreneurs sh=
+ared AI implementation experience and discussed competitiveness. The event wa=
+s a client-engagement initiative, not evidence that participating companies h=
+ad adopted a common bank-provided AI platform. [Read more](https://www.laprov=
+ence.com/article/region/6173750306267614/bnp-paribas-sensibilise-les-dirigean=
+ts-aux-enjeux-de-lia-nouveau-levier-de-competitivite)
+- **Group capital requirements** =E2=80=94 In a corporate disclosure separate=
+ from AI developments, BNP Paribas announced on 25 November its G-SIB bucket-=
+three classification, corresponding to a 2% buffer from January 2028. Subject=
+ to stated assumptions, its overall leverage-ratio requirement would rise fro=
+m 3.85% to 4.10%; the reported September leverage ratio was 4.44%. [Read more=
+](https://www.globenewswire.com/news-release/2026/11/25/3410502/0/en/2026-not=
+ification-by-the-acpr-regarding-bnp-paribas-s-classification-as-a-g-sib.html)
+
+
+### 4. CONTROL CONSIDERATIONS
+
+
+- Whether agent-payment permissions specify beneficiaries, purposes and expir=
+y dates as well as spending limits, with records separating customer consent =
+from the agent=E2=80=99s interpretation and subsequent execution? (Payments, =
+Legal)
+- Whether an authorised agent can still direct funds to a fraudulent merchant=
+, and how merchant verification, transaction monitoring and customer redress =
+interact when authentication succeeds? (Fraud, Customer Protection)
+- Whether collections and telesales agents preserve required disclosures, rec=
+ognise vulnerable customers and escalate disputes, with documented oversight =
+of language, contact frequency and the treatment of personal information? (Co=
+nduct, Collections)
+- Whether model inventories cover community quantisations and modified checkp=
+oints as separate controlled artefacts, including provenance, licence terms, =
+validation results and responsibility for security updates? (Model Risk, Tech=
+nology)
+- Whether local deployment assessments include runtime memory, maintenance, m=
+onitoring and support access, rather than treating downloadable weights or sm=
+aller checkpoints as sufficient evidence of sovereignty or cost savings? (Arc=
+hitecture, Procurement)
+- Whether accelerator benchmarks are translated into representative workload =
+tests, with equivalent quality thresholds and accounting for integration effo=
+rt, hardware utilisation, resilience and operational support costs? (Engineer=
+ing, Finance)
+- Whether agent expansion targets are matched by testing capacity, access con=
+trols and named business accountability, with production readiness assessed s=
+eparately from the number of agents developed? (Transformation, Operational R=
+isk)
+- Whether reported processing improvements distinguish elapsed time, employee=
+ workload and realised financial benefit, while tracking exception rates, cus=
+tomer outcomes and any work transferred to downstream teams? (Finance, Intern=
+al Audit)
+
+
+### 5. ALSO THIS WEEK
+
+
+- **[Macro & Capital]** =E2=80=94 Surelio raised CHF1 million to develop secu=
+rity for AI agents. [Read more](https://www.startupticker.ch/en/news/surelio-=
+raises-chf-1m-to-secure-ai-agents)
+- **[Macro & Capital]** =E2=80=94 Unsiloed AI raised $7.5 million in seed fun=
+ding led by Felicis for document extraction with source-location links. [Read=
+ more](https://www.lebigdata.fr/felicis-unsiloed-ai-extraction-documentaire-t=
+racable)
+- **[Retail & Products]** =E2=80=94 Visa described agent payments using spend=
+ing limits, authentication and purpose-limited tokens rather than card number=
+s. [Read more](https://unwire.pro/2026/11/23/visa-apac-ai-shopping-global-age=
+nts-interview/executive-interview/)
+- **[Talent & Workforce]** =E2=80=94 OK Financial Group opened recruitment fo=
+r approximately 40 AI-native interns, with an AI competency assessment for ap=
+plicants. [Read more](https://www.ajupress.com/view/20261123094470089)
+- **[Talent & Workforce]** =E2=80=94 LMG partnered with RMIT on AI training f=
+or mortgage brokers. [Read more](https://www.mpamag.com/au/specialty/educatio=
+n/lmg-teams-up-with-rmit-on-industry-first-ai-training-for-brokers/598860)
+- **[Core Banking & Operations]** =E2=80=94 ActiveViam described an agent tha=
+t investigates market-risk breaches and prepares escalation reports, leaving =
+decisions to risk officers. [Read more](https://www.risk.net/awards/7964525/b=
+est-use-of-machine-learningai-activeviam)
+- **[Core Banking & Operations]** =E2=80=94 Tencent reported reducing payment=
+s-complaint investigation turnaround from more than 20 days to four days usin=
+g an agentic workflow. [Read more](https://www.businesstimes.com.sg/companies=
+-markets/ai-agents-not-something-be-let-loose-customers-life-savings-uob-cfo)
+- **[Cyber & Risk]** =E2=80=94 FIS highlighted a reported 22% increase in UK =
+authorised push-payment fraud losses. [Read more](https://ffnews.com/news/uk-=
+finance-fraud-figures-being-digitally-savvy-is-no-defence-against-ai-fraud-9b=
+20bfeb)
+- **[Cyber & Risk]** =E2=80=94 Estonia warned the public against using DeepSe=
+ek, Qwen and Botastico platforms. [Read more](https://news.err.ee/1610206915/=
+estonia-warns-public-to-avoid-deepseek-qwen-and-botastico-ai-platforms)
+- **[Cyber & Risk]** =E2=80=94 Google DeepMind research examined limitations =
+of chain-of-thought monitoring. [Read more](https://cryptobriefing.com/google=
+-deepmind-chain-of-thought-monitoring-limits/)
+- **[Infrastructure]** =E2=80=94 Google added local AI-model support to Alloy=
+DB Omni. [Read more](https://securitybrief.co.uk/story/google-adds-local-ai-m=
+odel-support-to-alloydb-omni)
+- **[Peers]** =E2=80=94 Allianz CXTT, Multiverse Computing and IQM published =
+a benchmark for quantum AI-based malware detection. [Read more](https://multi=
+versecomputing.com/resources/cybersecurity-allianz-cxtt-multiverse-computing-=
+and-iqm-set-a-first-benchmark-for-quantum-ai)
+
+--===============1892873702343991429==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!doctype html><html lang=3D"en"><head><meta charset=3D"utf-8"><meta name=3D"=
+viewport" content=3D"width=3Ddevice-width, initial-scale=3D1"></head><body st=
+yle=3D"margin:0;padding:0;background:#f1f4f3;font-family:Arial,Helvetica,sans=
+-serif;color:#24332e;"><table role=3D"presentation" width=3D"100%" cellspacin=
+g=3D"0" cellpadding=3D"0" style=3D"background:#f1f4f3;"><tr><td align=3D"cent=
+er" style=3D"padding:20px 8px;"><!--[if mso]><table role=3D"presentation" wid=
+th=3D"800"><tr><td><![endif]--><table role=3D"presentation" width=3D"100%" ce=
+llspacing=3D"0" cellpadding=3D"0" style=3D"max-width:800px;background:#ffffff=
+;"><tr><td style=3D"background:#006b4e;padding:28px 30px;color:#ffffff;"><h1 =
+style=3D"font-size:29px;margin:0 0 10px;">Finance &amp; AI Briefing</h1><p st=
+yle=3D"font-size:15px;line-height:1.5;margin:0;">FIN-AI-2026-48 &nbsp;=C2=B7&=
+nbsp; 30 November 2026<br>Covering 23=E2=80=9329 November 2026</p></td></tr><=
+tr><td style=3D"padding:12px 30px 30px;font-size:16px;line-height:1.6;"><h3 s=
+tyle=3D"font-size:19px;color:#007d59;border-bottom:2px solid #008760;padding:=
+10px 0 8px;margin:28px 0 14px;">1. WHAT CHANGED</h3>
+<p style=3D"margin:0 0 15px;"><strong style=3D"font-weight:700;">Cashfree=E2=
+=80=99s agent wallet moves AI-assisted bill payment from recommendations into=
+ authorised execution.</strong></p>
+<p style=3D"margin:0 0 15px;">Reporting on 24 November described a wallet all=
+owing personal AI agents to pay bills within user-defined budgets. Cashfree s=
+aid more than 100 agents and bot developers had integrated the wallet. Other =
+payment categories remained under testing: the announcement does not establis=
+h unrestricted autonomous purchasing or bank-wide adoption.</p>
+<p style=3D"margin:0 0 15px;">The structural change is the separation between=
+ the person authorising expenditure and the software selecting or executing t=
+he payment. A budget constrains the amount an agent can spend, but does not b=
+y itself establish whether the beneficiary, timing or underlying obligation i=
+s legitimate.</p>
+<p style=3D"margin:0 0 15px;">For banks and payment providers, this changes t=
+he evidence needed when a transaction is disputed. Authentication, delegated =
+authority, merchant verification and execution records become connected contr=
+ol questions. A technically authorised payment can still produce an unintende=
+d customer outcome, making consent design and liability allocation central to=
+ product economics.</p>
+<p style=3D"margin:16px 0;padding:14px;background:#e8f4ef;border-left:4px sol=
+id #008760;">=E2=86=92 <strong>If you do one thing this week:</strong> Check =
+whether agent-payment records preserve the customer=E2=80=99s original instru=
+ction separately from the agent=E2=80=99s interpretation and executed transac=
+tion.</p>
+<p style=3D"margin:0 0 15px;"><a style=3D"color:#007d59;text-decoration:under=
+line;" href=3D"https://www.analyticsinsight.net/news/cashfree-wallet-can-ai-a=
+gents-now-pay-your-bills">Analytics Insight</a></p>
+<h3 style=3D"font-size:19px;color:#007d59;border-bottom:2px solid #008760;pad=
+ding:10px 0 8px;margin:28px 0 14px;">2. MODEL RACE</h3>
+<p style=3D"margin:0 0 15px;"><em style=3D"color:#53625e;">Evaluating foundat=
+ion model releases through enterprise cost, security, and data sovereignty.</=
+em></p>
+<h4 style=3D"font-size:17px;color:#173a32;margin:22px 0 5px;"><strong style=
+=3D"font-weight:700;">BAIDU: ERNIE 5.5 Flash weights</strong></h4>
+<p style=3D"margin:0 0 15px;"><a style=3D"color:#007d59;text-decoration:under=
+line;" href=3D"https://decrypt.co/384015/china-google-released-fast-new-ai-mo=
+del-free-baidu-ernie">Baidu releases commercially usable model weights</a></p>
+<p style=3D"margin:0 0 15px;">Reporting on 25 November confirms downloadable =
+ERNIE 5.5 Flash weights, creating a commercially usable alternative to propri=
+etary services. This is a weights-availability milestone following earlier pr=
+eview access. The reporting does not establish bank deployment costs, contrac=
+tual residency guarantees or independently measured hallucination reductions =
+in regulated financial workflows. <a style=3D"color:#007d59;text-decoration:u=
+nderline;" href=3D"https://decrypt.co/384015/china-google-released-fast-new-a=
+i-model-free-baidu-ernie">Read more</a></p>
+<h4 style=3D"font-size:17px;color:#173a32;margin:22px 0 5px;"><strong style=
+=3D"font-weight:700;">GOOGLE GEMMA: Community quantisation reduces hardware f=
+ootprint</strong></h4>
+<p style=3D"margin:0 0 15px;"><a style=3D"color:#007d59;text-decoration:under=
+line;" href=3D"https://alphasignal.ai/model/google-deepmind-s-gemma-4-31b-now=
+-fits-on-a-24gb-gpu">Gemma 4 31B checkpoint targets a 24GB GPU</a></p>
+<p style=3D"margin:0 0 15px;">Reported on 28 November, a community-published =
+four-bit quantisation reduces Gemma 4 31B=E2=80=99s checkpoint to 20.9GB. Thi=
+s is not a new Google release. Runtime memory exceeds weight size, limiting 2=
+4GB GPU headroom. Local deployment is the opportunity; production costs, lice=
+nce suitability and hallucination performance remain unestablished here. <a s=
+tyle=3D"color:#007d59;text-decoration:underline;" href=3D"https://alphasignal=
+.ai/model/google-deepmind-s-gemma-4-31b-now-fits-on-a-24gb-gpu">Read more</a>=
+</p>
+<h4 style=3D"font-size:17px;color:#173a32;margin:22px 0 5px;"><strong style=
+=3D"font-weight:700;">DEEPSEEK: Ascend 950 inference updates</strong></h4>
+<p style=3D"margin:0 0 15px;"><a style=3D"color:#007d59;text-decoration:under=
+line;" href=3D"https://pandaily.com/deepseek-ascend-950-flashmla-deepgemm-dee=
+pep-updates">DeepSeek updates open-source accelerator libraries</a></p>
+<p style=3D"margin:0 0 15px;">Updates reported on 29 November improve inferen=
+ce libraries for Huawei Ascend 950 accelerators, rather than introducing a ne=
+w foundation model. Project-reported throughput gains concern hardware execut=
+ion. They do not establish lower enterprise token prices, deployment jurisdic=
+tion, total operating savings or reduced hallucinations in banking applicatio=
+ns under production conditions. <a style=3D"color:#007d59;text-decoration:und=
+erline;" href=3D"https://pandaily.com/deepseek-ascend-950-flashmla-deepgemm-d=
+eepep-updates">Read more</a></p>
+<h3 style=3D"font-size:19px;color:#007d59;border-bottom:2px solid #008760;pad=
+ding:10px 0 8px;margin:28px 0 14px;">3. KEY DEVELOPMENTS</h3>
+<p style=3D"margin:0 0 15px;"><em style=3D"color:#53625e;">Verifiable industr=
+y milestones, major peer deployments, and regulatory framework shifts.</em></=
+p>
+<h4 style=3D"font-size:17px;color:#173a32;margin:22px 0 5px;"><strong style=
+=3D"font-weight:700;">BANK DANAMON: Collections and telesales partnership</st=
+rong></h4>
+<p style=3D"margin:0 0 15px;"><a style=3D"color:#007d59;text-decoration:under=
+line;" href=3D"https://technode.global/2026/11/24/bank-danamon-indonesia-adva=
+nce-intelligence-ink-ai-partnership/">Danamon and Advance Intelligence sign A=
+I memorandum</a></p>
+<p style=3D"margin:0 0 15px;">Bank Danamon and Advance Intelligence Group sig=
+ned an MOU to explore agents for collections and telesales, according to repo=
+rting on 24 November. The proposed applications retain Danamon oversight, wit=
+h customer-data processing subject to Indonesian protection and localisation =
+requirements. The agreement establishes an exploration programme, not a compl=
+eted production deployment. <a style=3D"color:#007d59;text-decoration:underli=
+ne;" href=3D"https://technode.global/2026/11/24/bank-danamon-indonesia-advanc=
+e-intelligence-ink-ai-partnership/">Read more</a></p>
+<h4 style=3D"font-size:17px;color:#173a32;margin:22px 0 5px;"><strong style=
+=3D"font-weight:700;">NH NONGHYUP BANK: Agent-development programme expands</=
+strong></h4>
+<p style=3D"margin:0 0 15px;"><a style=3D"color:#007d59;text-decoration:under=
+line;" href=3D"https://en.sedaily.com/finance/2026/11/26/nh-nonghyup-bank-shi=
+fts-to-continuous-ai-agent-development">Bank targets 150 agents during 2027</=
+a></p>
+<p style=3D"margin:0 0 15px;">NH NongHyup Bank plans to deploy 150 agents in =
+2027 and move from pilots to continuous development, with engineers working a=
+longside frontline employees. Its stated ambition extends AI across financial=
+ operations by 2030. These are delivery targets; the report does not establis=
+h that 150 agents are already operating. <a style=3D"color:#007d59;text-decor=
+ation:underline;" href=3D"https://en.sedaily.com/finance/2026/11/26/nh-nonghy=
+up-bank-shifts-to-continuous-ai-agent-development">Read more</a></p>
+<h4 style=3D"font-size:17px;color:#173a32;margin:22px 0 5px;"><strong style=
+=3D"font-weight:700;">AZERBAIJAN CENTRAL BANK: Model risk enters supervisory =
+priorities</strong></h4>
+<p style=3D"margin:0 0 15px;"><a style=3D"color:#007d59;text-decoration:under=
+line;" href=3D"https://www.trend.az/azerbaijan/4249958.html">Supervisor sets =
+out its 2027 focus</a></p>
+<p style=3D"margin:0 0 15px;">At the International Banking Forum on 24 Novemb=
+er, Azerbaijan=E2=80=99s central bank identified model risk as a key supervis=
+ory priority for 2027, alongside credit and operational risk. The announcemen=
+t places model oversight on the supervisory agenda; it does not itself establ=
+ish detailed new capital requirements or completed findings against banks. <a=
+ style=3D"color:#007d59;text-decoration:underline;" href=3D"https://www.trend=
+.az/azerbaijan/4249958.html">Read more</a></p>
+<h4 style=3D"font-size:17px;color:#173a32;margin:22px 0 5px;"><strong style=
+=3D"font-weight:700;">INDIA: Consultation prepares sector-specific AI governa=
+nce</strong></h4>
+<p style=3D"margin:0 0 15px;"><a style=3D"color:#007d59;text-decoration:under=
+line;" href=3D"https://economictimes.indiatimes.com/tech/artificial-intellige=
+nce/ai-consultation-paper-to-set-ground-for-sectoral-rules-officials/articles=
+how/136111515.cms">Officials outline planned AI consultation paper</a></p>
+<p style=3D"margin:0 0 15px;">Officials said India=E2=80=99s technology minis=
+try is preparing an AI consultation paper establishing common governance prin=
+ciples that sectoral regulators could adapt. Reporting on 24 November describ=
+es a proposed framework rather than enacted financial-services rules. The dis=
+tinction separates policy direction from requirements already binding on bank=
+s, insurers or other regulated institutions. <a style=3D"color:#007d59;text-d=
+ecoration:underline;" href=3D"https://economictimes.indiatimes.com/tech/artif=
+icial-intelligence/ai-consultation-paper-to-set-ground-for-sectoral-rules-off=
+icials/articleshow/136111515.cms">Read more</a></p>
+<h3 style=3D"font-size:19px;color:#007d59;border-bottom:2px solid #008760;pad=
+ding:10px 0 8px;margin:28px 0 14px;">GROUP FOCUS</h3>
+<p style=3D"margin:0 0 15px;"><em style=3D"color:#53625e;">Published operatio=
+nal updates, client initiatives and corporate disclosures across BNP Paribas =
+Group and entities.</em></p>
+<ul style=3D"padding-left:22px;margin:0 0 18px;">
+<li style=3D"margin-bottom:12px;"><strong style=3D"font-weight:700;">Axepta c=
+ontract-termination processing</strong> =E2=80=94 A Salesforce executive=E2=
+=80=99s account published on 27 November described Axepta BNP Paribas using a=
+gents to perform contract-termination checks. Reported processing time fell f=
+rom 20=E2=80=9330 minutes to three minutes, with an 80% workload reduction. T=
+hese are vendor-reported operational figures, not independently audited group=
+-wide savings. <a style=3D"color:#007d59;text-decoration:underline;" href=3D"=
+https://fdmagazine.be/columns/de-cfo-draagt-steeds-vaker-de-verantwoordelijkh=
+eid-voor-ai-in-het-bedrijf/">Read more</a></li>
+<li style=3D"margin-bottom:12px;"><strong style=3D"font-weight:700;">Provence=
+ M=C3=A9diterran=C3=A9e client engagement</strong> =E2=80=94 Coverage publish=
+ed on 24 November described a BNP Paribas business-centre event in Marseille =
+for approximately 30 SME and mid-sized-company leaders. Entrepreneurs shared =
+AI implementation experience and discussed competitiveness. The event was a c=
+lient-engagement initiative, not evidence that participating companies had ad=
+opted a common bank-provided AI platform. <a style=3D"color:#007d59;text-deco=
+ration:underline;" href=3D"https://www.laprovence.com/article/region/61737503=
+06267614/bnp-paribas-sensibilise-les-dirigeants-aux-enjeux-de-lia-nouveau-lev=
+ier-de-competitivite">Read more</a></li>
+<li style=3D"margin-bottom:12px;"><strong style=3D"font-weight:700;">Group ca=
+pital requirements</strong> =E2=80=94 In a corporate disclosure separate from=
+ AI developments, BNP Paribas announced on 25 November its G-SIB bucket-three=
+ classification, corresponding to a 2% buffer from January 2028. Subject to s=
+tated assumptions, its overall leverage-ratio requirement would rise from 3.8=
+5% to 4.10%; the reported September leverage ratio was 4.44%. <a style=3D"col=
+or:#007d59;text-decoration:underline;" href=3D"https://www.globenewswire.com/=
+news-release/2026/11/25/3410502/0/en/2026-notification-by-the-acpr-regarding-=
+bnp-paribas-s-classification-as-a-g-sib.html">Read more</a></li>
+</ul>
+<h3 style=3D"font-size:19px;color:#007d59;border-bottom:2px solid #008760;pad=
+ding:10px 0 8px;margin:28px 0 14px;">4. CONTROL CONSIDERATIONS</h3>
+<ul style=3D"padding-left:22px;margin:0 0 18px;">
+<li style=3D"margin-bottom:12px;">Whether agent-payment permissions specify b=
+eneficiaries, purposes and expiry dates as well as spending limits, with reco=
+rds separating customer consent from the agent=E2=80=99s interpretation and s=
+ubsequent execution? (Payments, Legal)</li>
+<li style=3D"margin-bottom:12px;">Whether an authorised agent can still direc=
+t funds to a fraudulent merchant, and how merchant verification, transaction =
+monitoring and customer redress interact when authentication succeeds? (Fraud=
+, Customer Protection)</li>
+<li style=3D"margin-bottom:12px;">Whether collections and telesales agents pr=
+eserve required disclosures, recognise vulnerable customers and escalate disp=
+utes, with documented oversight of language, contact frequency and the treatm=
+ent of personal information? (Conduct, Collections)</li>
+<li style=3D"margin-bottom:12px;">Whether model inventories cover community q=
+uantisations and modified checkpoints as separate controlled artefacts, inclu=
+ding provenance, licence terms, validation results and responsibility for sec=
+urity updates? (Model Risk, Technology)</li>
+<li style=3D"margin-bottom:12px;">Whether local deployment assessments includ=
+e runtime memory, maintenance, monitoring and support access, rather than tre=
+ating downloadable weights or smaller checkpoints as sufficient evidence of s=
+overeignty or cost savings? (Architecture, Procurement)</li>
+<li style=3D"margin-bottom:12px;">Whether accelerator benchmarks are translat=
+ed into representative workload tests, with equivalent quality thresholds and=
+ accounting for integration effort, hardware utilisation, resilience and oper=
+ational support costs? (Engineering, Finance)</li>
+<li style=3D"margin-bottom:12px;">Whether agent expansion targets are matched=
+ by testing capacity, access controls and named business accountability, with=
+ production readiness assessed separately from the number of agents developed=
+? (Transformation, Operational Risk)</li>
+<li style=3D"margin-bottom:12px;">Whether reported processing improvements di=
+stinguish elapsed time, employee workload and realised financial benefit, whi=
+le tracking exception rates, customer outcomes and any work transferred to do=
+wnstream teams? (Finance, Internal Audit)</li>
+</ul>
+<h3 style=3D"font-size:19px;color:#007d59;border-bottom:2px solid #008760;pad=
+ding:10px 0 8px;margin:28px 0 14px;">5. ALSO THIS WEEK</h3>
+<ul style=3D"padding-left:22px;margin:0 0 18px;">
+<li style=3D"margin-bottom:12px;"><strong style=3D"font-weight:700;">[Macro &=
+amp; Capital]</strong> =E2=80=94 Surelio raised CHF1 million to develop secur=
+ity for AI agents. <a style=3D"color:#007d59;text-decoration:underline;" href=
+=3D"https://www.startupticker.ch/en/news/surelio-raises-chf-1m-to-secure-ai-a=
+gents">Read more</a></li>
+<li style=3D"margin-bottom:12px;"><strong style=3D"font-weight:700;">[Macro &=
+amp; Capital]</strong> =E2=80=94 Unsiloed AI raised $7.5 million in seed fund=
+ing led by Felicis for document extraction with source-location links. <a sty=
+le=3D"color:#007d59;text-decoration:underline;" href=3D"https://www.lebigdata=
+.fr/felicis-unsiloed-ai-extraction-documentaire-tracable">Read more</a></li>
+<li style=3D"margin-bottom:12px;"><strong style=3D"font-weight:700;">[Retail =
+&amp; Products]</strong> =E2=80=94 Visa described agent payments using spendi=
+ng limits, authentication and purpose-limited tokens rather than card numbers=
+. <a style=3D"color:#007d59;text-decoration:underline;" href=3D"https://unwir=
+e.pro/2026/11/23/visa-apac-ai-shopping-global-agents-interview/executive-inte=
+rview/">Read more</a></li>
+<li style=3D"margin-bottom:12px;"><strong style=3D"font-weight:700;">[Talent =
+&amp; Workforce]</strong> =E2=80=94 OK Financial Group opened recruitment for=
+ approximately 40 AI-native interns, with an AI competency assessment for app=
+licants. <a style=3D"color:#007d59;text-decoration:underline;" href=3D"https:=
+//www.ajupress.com/view/20261123094470089">Read more</a></li>
+<li style=3D"margin-bottom:12px;"><strong style=3D"font-weight:700;">[Talent =
+&amp; Workforce]</strong> =E2=80=94 LMG partnered with RMIT on AI training fo=
+r mortgage brokers. <a style=3D"color:#007d59;text-decoration:underline;" hre=
+f=3D"https://www.mpamag.com/au/specialty/education/lmg-teams-up-with-rmit-on-=
+industry-first-ai-training-for-brokers/598860">Read more</a></li>
+<li style=3D"margin-bottom:12px;"><strong style=3D"font-weight:700;">[Core Ba=
+nking &amp; Operations]</strong> =E2=80=94 ActiveViam described an agent that=
+ investigates market-risk breaches and prepares escalation reports, leaving d=
+ecisions to risk officers. <a style=3D"color:#007d59;text-decoration:underlin=
+e;" href=3D"https://www.risk.net/awards/7964525/best-use-of-machine-learninga=
+i-activeviam">Read more</a></li>
+<li style=3D"margin-bottom:12px;"><strong style=3D"font-weight:700;">[Core Ba=
+nking &amp; Operations]</strong> =E2=80=94 Tencent reported reducing payments=
+-complaint investigation turnaround from more than 20 days to four days using=
+ an agentic workflow. <a style=3D"color:#007d59;text-decoration:underline;" h=
+ref=3D"https://www.businesstimes.com.sg/companies-markets/ai-agents-not-somet=
+hing-be-let-loose-customers-life-savings-uob-cfo">Read more</a></li>
+<li style=3D"margin-bottom:12px;"><strong style=3D"font-weight:700;">[Cyber &=
+amp; Risk]</strong> =E2=80=94 FIS highlighted a reported 22% increase in UK a=
+uthorised push-payment fraud losses. <a style=3D"color:#007d59;text-decoratio=
+n:underline;" href=3D"https://ffnews.com/news/uk-finance-fraud-figures-being-=
+digitally-savvy-is-no-defence-against-ai-fraud-9b20bfeb">Read more</a></li>
+<li style=3D"margin-bottom:12px;"><strong style=3D"font-weight:700;">[Cyber &=
+amp; Risk]</strong> =E2=80=94 Estonia warned the public against using DeepSee=
+k, Qwen and Botastico platforms. <a style=3D"color:#007d59;text-decoration:un=
+derline;" href=3D"https://news.err.ee/1610206915/estonia-warns-public-to-avoi=
+d-deepseek-qwen-and-botastico-ai-platforms">Read more</a></li>
+<li style=3D"margin-bottom:12px;"><strong style=3D"font-weight:700;">[Cyber &=
+amp; Risk]</strong> =E2=80=94 Google DeepMind research examined limitations o=
+f chain-of-thought monitoring. <a style=3D"color:#007d59;text-decoration:unde=
+rline;" href=3D"https://cryptobriefing.com/google-deepmind-chain-of-thought-m=
+onitoring-limits/">Read more</a></li>
+<li style=3D"margin-bottom:12px;"><strong style=3D"font-weight:700;">[Infrast=
+ructure]</strong> =E2=80=94 Google added local AI-model support to AlloyDB Om=
+ni. <a style=3D"color:#007d59;text-decoration:underline;" href=3D"https://sec=
+uritybrief.co.uk/story/google-adds-local-ai-model-support-to-alloydb-omni">Re=
+ad more</a></li>
+<li style=3D"margin-bottom:12px;"><strong style=3D"font-weight:700;">[Peers]<=
+/strong> =E2=80=94 Allianz CXTT, Multiverse Computing and IQM published a ben=
+chmark for quantum AI-based malware detection. <a style=3D"color:#007d59;text=
+-decoration:underline;" href=3D"https://multiversecomputing.com/resources/cyb=
+ersecurity-allianz-cxtt-multiverse-computing-and-iqm-set-a-first-benchmark-fo=
+r-quantum-ai">Read more</a></li>
+</ul>
+</td></tr><tr><td style=3D"background:#e8f4ef;padding:16px 30px;font-size:13p=
+x;color:#426158;">FIN-AI-2026-48 &nbsp;|&nbsp; End of briefing</td></tr></tab=
+le><!--[if mso]></td></tr></table><![endif]--></td></tr></table></body></html>
+
+--===============1892873702343991429==--
